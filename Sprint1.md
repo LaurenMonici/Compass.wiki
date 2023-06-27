@@ -38,6 +38,5 @@ ____________________________________________________
  - [Contêineres]()
  - [Infraestrutura global]()
 ____________________________________________________
-### **Dia 9 - **
- - **Webinar Infosec**
-   - [CyberSecurity]()
+### **Dia 9 - Webinar Infosec**
+ - [CyberSecurity]()
