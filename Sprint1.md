@@ -1,3 +1,4 @@
+>Obtive auxílio da Andressa Monteiro para entender o funcionamento dessa wiki 
 ### **Dia 1 - Conhecendo o Git**
  - [Comandos utilizados no git](https://github.com/LaurenMonici/GitSprints/issues/15)
 _____________________________________________________
