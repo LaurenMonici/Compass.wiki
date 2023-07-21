@@ -60,7 +60,7 @@ __________________________________________________________
  - Não existe somente um fluxo
 
 ___________________________________________________________
-### **Dia 6 - Introdução às atividades de análise de teste & Priorização em diferentes aplicações**
+## **Dia 6 - Introdução às atividades de análise de teste & Priorização em diferentes aplicações**
 **Vídeo 1**
 - Profissional de QA – é responsável pela atividade que garante qualidade no processo de desenvolvimento.
   - Domínio da arquitetura dos projetos
@@ -83,7 +83,7 @@ Rotas de prioridade, é definido pelas ações que afetam o objetivo principal d
 Priorizar não significa deixar de testar, mas sim definir aquele que irão gerar mais problemas
 
 ____________________________________________________________
-### **Dia 7 - Análise HTTP e API REST**
+## **Dia 7 - Análise HTTP e API REST**
 
 **Mapa mental da API Serverest**
 
