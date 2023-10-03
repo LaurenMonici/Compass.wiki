@@ -8,3 +8,4 @@
  - Testes exploratórios
  - Report de Bugs
  - Sujestões de melhoria
+ - Criação de Mapa Mental da Api
